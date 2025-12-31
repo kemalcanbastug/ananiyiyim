@@ -1,0 +1,187 @@
+:root { 
+    --bg: #2d5a27; 
+    --white: #ffffff; 
+}
+
+body, html { 
+    margin: 0; 
+    padding: 0; 
+    height: 100%; 
+    background: var(--bg); 
+    font-family: sans-serif; 
+    overflow: hidden; 
+}
+
+#game-container { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    height: 100%; 
+    position: relative; 
+}
+
+#counter { 
+    position: absolute; 
+    top: 20px; 
+    right: 20px; 
+    font-size: 32px; 
+    color: white; 
+    font-weight: bold; 
+    z-index: 10;
+}
+
+#toolbar { 
+    margin-top: 20px; 
+    display: flex; 
+    gap: 10px; 
+    z-index: 10; 
+}
+
+.tool-btn { 
+    padding: 12px 20px; 
+    border: none; 
+    border-radius: 25px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: 0.3s; 
+    background: white;
+}
+
+.active { 
+    background: #ffeb3b; 
+    transform: scale(1.1); 
+    box-shadow: 0 0 10px gold; 
+}
+
+#character-area { 
+    margin-top: 40px; 
+    position: relative; 
+    width: 300px; 
+    text-align: center; 
+}
+
+#main-character { 
+    width: 100%; 
+    border-radius: 15px; 
+    transition: 0.1s; 
+}
+
+/* --- EMOJİ (MİMİK) TAM AYARI BURADA --- */
+#mimic-overlay {
+    position: absolute;
+    top: 1%;      /* Senin dediğin gibi tam oturan yükseklik */
+    left: -14%;     /* Emojiyi biraz sağa kaydırarak dengeledik */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-size: 110px;
+    pointer-events: none;
+    z-index: 5;
+}
+
+#kivi-stain { 
+    position: absolute; 
+    top: 30%; 
+    left: 25%; 
+    width: 150px; 
+    height: 150px; 
+    background: rgba(124, 252, 0, 0.5); 
+    border-radius: 50%; 
+    filter: blur(20px); 
+    display: none; 
+}
+
+#speech-bubble { 
+    background: white; 
+    padding: 20px; 
+    border-radius: 20px; 
+    margin-top: 20px; 
+    font-weight: bold; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
+    transition: 1s; 
+    z-index: 10;
+}
+
+#special-announcement { 
+    position: fixed; 
+    top: 50%; 
+    width: 100%; 
+    text-align: center; 
+    font-size: 50px; 
+    color: white; 
+    text-shadow: 3px 3px 5px red; 
+    z-index: 100; 
+    font-weight: bold; 
+}
+
+/* Overlay ve Final Gülücük */
+#overlay { 
+    position: fixed; 
+    inset: 0; 
+    background: black; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    z-index: 1000; 
+}
+
+#modal-box { 
+    background: white; 
+    padding: 30px; 
+    border-radius: 15px; 
+    text-align: center; 
+}
+
+#final-smile {
+    font-size: 100px; 
+    color: white; 
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 2s ease-in;
+}
+
+.fade-in { opacity: 1 !important; }
+
+#parchment-screen { 
+    position: fixed; 
+    inset: 0; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background: rgba(0,0,0,0.85); 
+    z-index: 2000; 
+}
+
+#parchment-img { 
+    width: 90%; 
+    max-width: 500px; 
+    height: auto; 
+}
+
+#parchment-content { 
+    position: absolute; 
+    width: 70%; 
+    max-width: 350px; 
+    text-align: center; 
+    color: #3e2723; 
+    font-style: italic; 
+    font-weight: bold; 
+}
+
+.hidden { display: none !important; }
+
+.shake { animation: shake 0.15s; }
+@keyframes shake { 
+    0% {transform: translateX(5px)} 
+    50% {transform: translateX(-5px)} 
+    100% {transform: translateX(0)} 
+}
+
+button { 
+    margin: 10px; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    border: 1px solid #ccc; 
+    font-weight: bold;
+}

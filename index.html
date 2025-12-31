@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kemo'nun Hikayesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="counter">80</div>
+
+        <div id="toolbar">
+            <button class="tool-btn active" data-tool="sopa">🏏 SOPA</button>
+            <button class="tool-btn" data-tool="kivi">🥝 KİVİ</button>
+            <button class="tool-btn" data-tool="deniz">🌊 DENİZE AT</button>
+        </div>
+
+        <div id="character-area">
+            <img src="assets/karakter.png" id="main-character" alt="Karakter">
+            <div id="mimic-overlay"></div>
+            <div id="kivi-stain"></div>
+        </div>
+
+        <div id="speech-bubble" class="hidden"></div>
+        <div id="special-announcement" class="hidden">YAŞASIN MUŞ MALAZGİRT</div>
+
+        <div id="overlay" class="hidden">
+            <div id="modal-box">
+                <p id="modal-text"></p>
+                <div id="modal-buttons"></div>
+            </div>
+            <div id="final-smile" class="hidden">:)</div>
+        </div>
+
+        <div id="parchment-screen" class="hidden">
+            <img src="assets/parchment.png" id="parchment-img">
+            <div id="parchment-content">
+                <p id="parchment-text"></p>
+                <div id="parchment-buttons"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
